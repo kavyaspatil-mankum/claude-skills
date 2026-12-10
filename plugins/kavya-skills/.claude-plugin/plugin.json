@@ -1,0 +1,13 @@
+{
+  "name": "kavya-skills",
+  "version": "1.0.0",
+  "description": "Blueprint maps, ICU antibiotic sessions, seminar builder, a front-door agent and a Juice design helper",
+  "author": {
+    "name": "Kavya Patil",
+    "url": "https://github.com/kavyaspatil-mankum"
+  },
+  "homepage": "https://github.com/kavyaspatil-mankum/claude-skills",
+  "repository": "https://github.com/kavyaspatil-mankum/claude-skills",
+  "license": "MIT",
+  "keywords": ["planning", "critical-care", "medical-education", "seminar", "antibiotics"]
+}

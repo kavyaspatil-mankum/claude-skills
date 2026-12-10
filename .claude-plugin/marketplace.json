@@ -1,0 +1,15 @@
+{
+  "name": "kavyaspatil-skills",
+  "description": "Skills by Kavya Patil: plan builds with a blueprint map, teach ICU medicine, build seminars",
+  "owner": {
+    "name": "Kavya Patil",
+    "url": "https://github.com/kavyaspatil-mankum"
+  },
+  "plugins": [
+    {
+      "name": "kavya-skills",
+      "source": "./plugins/kavya-skills",
+      "description": "Blueprint maps, ICU antibiotic sessions, seminar builder, a front-door agent and a Juice design helper"
+    }
+  ]
+}
